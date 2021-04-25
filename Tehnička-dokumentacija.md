@@ -64,6 +64,6 @@ ponudeni_odgovori |
 izabrao | 
 dani_odgovori | 
 
-Sljedeća slika prikazuje ERA model i sve entitete sa pripadnim vezama koje je potrebno u bazi podataka kreirati da bi aplikacija funkcionirala na način na koji je zamišljeno.
-
+Sljedeća slika prikazuje ERA model i sve entitete sa pripadnim vezama koje je potrebno u bazi podataka kreirati da bi aplikacija funkcionirala na način na koji je zamišljeno.<br/>
+![ERA model](https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/era_model.png)
 ## 2.6. Arhitektura sustava(Valentina Tucelj)
