@@ -30,7 +30,7 @@ Nastavnicima je omogućeno da kreiraju novi ispit/kviz za predmet i cjelinu koju
 Nastavnik može pogledati sva pitanja za pojedinu cjelinu (zajedno sa ponuđenim odgovorima i točnim odgovorima) te po potrebi može izbrisati ili izmijeniti neko pitanje ukoliko je krivo, isto tako i odgovore.
 
 ***
-##Tehnologija i oprema
+## Tehnologija i oprema
 * C# (.NET, Windows Forms)
 * MSSQL (za kreiranje i korištenje baze podataka)
 * GitHub (za dokumentiranje i verzioniranje koda)
