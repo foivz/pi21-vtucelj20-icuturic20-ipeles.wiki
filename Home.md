@@ -17,6 +17,7 @@ Glavni zadatak ovog projekta jest izrada desktop aplikacije čija je glavna zada
 2. Rješavanje kviza
 3. Dodavanje novih pitanja
 4. Pregled pojedinog ispita/kviza
+
 <br/><br/>Postoje još i funkcionalnosti kao što su dodavanje novih učenika, novih nastavnika, novih škola ili prijava krivog pitanja.
 
 ***
