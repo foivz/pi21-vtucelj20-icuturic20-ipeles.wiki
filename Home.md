@@ -4,10 +4,11 @@
 ## Opće informacije
 Kviz za provjeru znanja je projekt u sklopu kolegija Programsko inženjerstvo na 3. godini preddiplomskog studija.<br/><br/>
 **Članovi tima:**
-* Irena Peleš
-* Valentina Tucelj<br/><br/>
+<br/>Irena Peleš<br/>
+Valentina Tucelj<br/>
+
 **Mentor:**
-* Zlatko Stapić
+<br/>Zlatko Stapić
 
 ***
 
