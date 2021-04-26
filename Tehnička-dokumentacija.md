@@ -41,7 +41,7 @@ Uz funkcionalne zahtjeve koji opisuju kako aplikacija radi bitno je navesti i ne
 * kratko vrijeme reagiranja na korisničku radnju
 * kod testiranja potrebno mjeriti vrijeme reagiranja<br/>
 
-# Specifikacija dizajna proizvoda
+# 2. Specifikacija dizajna proizvoda
 ## 2.1. Namjena aplikacije(Valentina Tucelj)
 Ova aplikacija namijenjena je učenicima viših razreda osnovnih škola i njihovim nastavnicima za lakšu i moderniju provjeru usvojenog znanja, a istovremeno i učenje ili ponavljanje gradiva kroz rješavanje raznih kvizova pripremljenih od strane nastavnika. S obzirom na trenutnu epidemiološku situaciju u cijelom svijetu, korištenje tehnologije više nije opcionalno nego je postalo nužno. Svrha aplikacije je olakšati nastavnicima pripremu kvizova za provjeru znanja, a učenicima kroz moderan i jednostavan dizajn omogućiti ponavljanje gradiva rješavajući kvizove.
 ## 2.2. Namjena dokumenta(Valentina Tucelj)
@@ -51,7 +51,7 @@ Kako je već nekoliko puta navedeno, glavna funkcionalnost aplikacije jest rješ
 ## 2.4. Pohrana podataka aplikacije(Valentina Tucelj)
 Podaci će biti pohranjeni i centraliziranoj, relacijskoj bazi podataka koja će se nalaziti na serveru kolegija, PI server.
 ## 2.5. Specifični zahtjevi
-### ERA model
+### 2.5.1. ERA model
 Sljedeća tablica ukratko opisuje entitete iz ERA modela danog u nastavku.
 Entitet | Opis
 ------- | -------
@@ -73,6 +73,6 @@ Sljedeća slika prikazuje ERA model i sve entitete sa pripadnim vezama koje je p
 <a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/era_model.png" target="_blank">
   <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/era_model.png" />
 </a>
-### Okidači u bazi podataka
+### 2.5.2. Okidači u bazi podataka
 U bazi podataka biti će kreiran okidač nad tablicom dani_odgovori koji se aktivirana nakon svakog dodavanja novog zapisa u tablicu i na temelju danog odgovora (koji može biti točan +1 bod ili netočan +0 bodova) izračunava i ažurira rezultat iz tablice izabrao za pokušaj rješavanja kviza koji je trenutno u tijeku.
-## 2.6. Arhitektura sustava(Valentina Tucelj)
+### 2.5.3. Arhitektura sustava(Valentina Tucelj)
