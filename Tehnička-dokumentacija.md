@@ -43,29 +43,36 @@ Uz funkcionalne zahtjeve koji opisuju kako aplikacija radi bitno je navesti i ne
 
 # Specifikacija dizajna proizvoda
 ## 2.1. Namjena aplikacije(Valentina Tucelj)
+Ova aplikacija namijenjena je učenicima viših razreda osnovnih škola i njihovim nastavnicima za lakšu i moderniju provjeru usvojenog znanja, a istovremeno i učenje ili ponavljanje gradiva kroz rješavanje raznih kvizova pripremljenih od strane nastavnika. S obzirom na trenutnu epidemiološku situaciju u cijelom svijetu, korištenje tehnologije više nije opcionalno nego je postalo nužno. Svrha aplikacije je olakšati nastavnicima pripremu kvizova za provjeru znanja, a učenicima kroz moderan i jednostavan dizajn omogućiti ponavljanje gradiva rješavajući kvizove.
 ## 2.2. Namjena dokumenta(Valentina Tucelj)
+Namjena dokumenta je što detaljnije razraditi i opisati svaku od ranije navedenih funkcionalnosti koje aplikacija podržava. S ciljem da ovaj dokument kasnije bude od pomoći programerima i onima koji će nastaviti s implementacijom aplikacije i njezinih dijelova, dokument će obuhvatiti sve bitne aspekte svake funkcionalnosti
 ## 2.3. Opseg projekta(Valentina Tucelj)
+Kako je već nekoliko puta navedeno, glavna funkcionalnost aplikacije jest rješavanje kviza za provjeru znanja od strane učenika. Nastavnicima je omogućeno dodavanje novih cjelina, ispita i pitanja, također mogu pratiti statistike učenika i njihovih pokušaja rješavanja. Za svaku školu postoji jedan admin koji je za tu školu zadužen i može toj školi dodavati nove nastavnike ili učenike. Također postoji i superadmin koji može kreirati nove škole i njihove admine tako da se aplikacija može koristi na više strana. Aplikacija će imati 4 različita početna korisnička sučelja, ovisno o tome da li se ulogirao superadmin, admin, nastavnik ili učenik. Sustav će se bazirati na centraliziranoj, relacijskoj bazi podataka.
 ## 2.4. Pohrana podataka aplikacije(Valentina Tucelj)
-## 2.5. ERA model
+Podaci će biti pohranjeni i centraliziranoj, relacijskoj bazi podataka koja će se nalaziti na serveru kolegija, PI server.
+## 2.5. Specifični zahtjevi
+### ERA model
 Sljedeća tablica ukratko opisuje entitete iz ERA modela danog u nastavku.
 Entitet | Opis
 ------- | -------
-tipovi_korisnika | 
-korisnici | 
-skole | 
-razredi | 
-predmeti | 
-pripada | 
-zaduzen_za | 
-cjeline | 
-ispiti | 
-pitanja | 
-ponudeni_odgovori | 
-izabrao | 
-dani_odgovori | 
+tipovi_korisnika | Tablica tipovi_korisnika sadrži nazive svih uloga koje su u aplikaciji dozvoljene, to su superadmin, admin, nastavnik i učenik. Svaki od naziva ima pripadajući id.
+korisnici | Tablica korisnici sadrži podatke o svim korisnicima aplikacije: primarni ključ - id, korisničko ime, lozinku, ime , prezime, mail, adresu, poštanski broj, status (aktivan - 1 ili neaktivan - 0), obavezan vanjski ključ tip_id na tablicu tipovi_korisnika i neobavezan vanjski ključ razred_id na tablicu razredi. Zadnji vanjski ključ je obavezno popuniti samo za korisnike koji su tipa učenik. 
+skole | Tablica skole sadrži popis svih škola na kojima je aplikacija instalirana i koristi se. Atributi su: primarni ključ - id, naziv škole, adresa škole i obavezan vanjski ključ zaduzen_korisnik_admin na tablicu korisnici, to je admin pojedine škole. 
+razredi | Popis svih razreda pojedine škole: primarni ključ - id, naziv razreda i vanjski ključ na tablicu škole da bi se moglo znati kojoj školi razred pripada.
+predmeti | Tablica predmeti sadrži popis svih premeta koji se mogu pojaviti u višim razredima osnovnih škola: primarni ključ - id i naziv predmeta.
+pripada | Slabi entitet za realizaciju veze više:više između tablica razredi i predmeti. Sadrži složeni primarni ključ koji se sastoji od vanjskog ključa razred_id na tablicu razredi i vanjskog ključa predmet_id na tablicu predmeti.
+zaduzen_za | Slabi entitet za realizaciju veze više:više:više između tablica korisnici, razredi i predmeti. Odnosi se na korisnike koji su tipa nastavnik jer jedan nastavnik može biti zadužen za više razreda, ali i više predmeta isto tako za jedan razred može biti zaduženo više nastavnika, ovisno o predmetu.
+cjeline | Tablica cjeline sadrži popis svih cjelina pojedinog razreda i predmeta: primarni ključ - id, naziv cjeline, dva vanjska ključa na tablice razredi i predmeti.
+ispiti | Tablica ispita sadrži popis svih ispita koji su dostupni za rješavanje u pojedinoj cjelini: primarni ključ - id, naziv ispita i vanjski ključ na tablicu cjeline. 
+pitanja | Tablica pitanja sadrži popis svih pitanja pojedinog ispita: primarni ključ - id, tekst pitanja te dva vanjska ključa na tablice ispiti i korisnici. Drugi vanjski ključ na tablicu korisnici bitan je iz razloga što želimo znati koji korisnik je kreirao pitanje.
+ponudeni_odgovori | Tablica ponuđenih odgovora sadrži sve ponuđene odgovore na bilo koje pitanje, a pomoću vanjskog ključa na tablicu pitanja može se odrediti kojem točno pitanju su odgovori namijenjeni. Tablica sadrži sljedeće atribute: primarni ključ - id, tekst odgovora, boolean da li je odgovor točan ili ne i jedan vanjski ključ.
+izabrao | Slabi entitet za realizaciju veze više:više između tablica korisnici i ispiti, prvenstveno namijenjena korisnicima tipa učenik. Sastoji se od složenog primarnog ključa i atributa datum i vrijeme početka rješavanja nekog kviza, datum i vrijeme završetka te atributa rezultat koji je po defaultu postavljen na 0.
+dani_odgovori | Slabi entitet za realizaciju veze više:više između tablica korisnici i ponudeni_odgovori u kojoj se pamte svi dani odgovori pojedinog korisnika. Osim složenog primarnog ključa sadrži i atribut datum i vrijeme danog odgovora koji služi za utvrđivanje rezultata pojedinog pokušaja rješavanja kviza za provjeru znanja.
 
 Sljedeća slika prikazuje ERA model i sve entitete sa pripadnim vezama koje je potrebno u bazi podataka kreirati da bi aplikacija funkcionirala na način na koji je zamišljeno.<br/>
 <a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/era_model.png" target="_blank">
   <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/era_model.png" />
 </a>
+### Okidači u bazi podataka
+U bazi podataka biti će kreiran okidač nad tablicom dani_odgovori koji se aktivirana nakon svakog dodavanja novog zapisa u tablicu i na temelju danog odgovora (koji može biti točan +1 bod ili netočan +0 bodova) izračunava i ažurira rezultat iz tablice izabrao za pokušaj rješavanja kviza koji je trenutno u tijeku.
 ## 2.6. Arhitektura sustava(Valentina Tucelj)
