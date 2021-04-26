@@ -51,7 +51,7 @@ Kako je već nekoliko puta navedeno, glavna funkcionalnost aplikacije jest rješ
 ## 2.4. Pohrana podataka aplikacije(Valentina Tucelj)
 Podaci će biti pohranjeni i centraliziranoj, relacijskoj bazi podataka koja će se nalaziti na serveru kolegija, PI server.
 ## 2.5. Specifični zahtjevi
-### 2.5.1. ERA model
+### 2.5.1. ERA model(Valentina Tucelj)
 Sljedeća tablica ukratko opisuje entitete iz ERA modela danog u nastavku.
 Entitet | Opis
 ------- | -------
@@ -73,6 +73,6 @@ Sljedeća slika prikazuje ERA model i sve entitete sa pripadnim vezama koje je p
 <a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/era_model.png" target="_blank">
   <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/era_model.png" />
 </a>
-### 2.5.2. Okidači u bazi podataka
+### 2.5.2. Okidači u bazi podataka(Valentina Tucelj)
 U bazi podataka biti će kreiran okidač nad tablicom dani_odgovori koji se aktivirana nakon svakog dodavanja novog zapisa u tablicu i na temelju danog odgovora (koji može biti točan +1 bod ili netočan +0 bodova) izračunava i ažurira rezultat iz tablice izabrao za pokušaj rješavanja kviza koji je trenutno u tijeku.
-### 2.5.3. Arhitektura sustava(Valentina Tucelj)
+### 2.6. Arhitektura sustava(Valentina Tucelj)
