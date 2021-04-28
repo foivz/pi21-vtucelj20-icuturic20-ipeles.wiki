@@ -75,4 +75,18 @@ Sljedeća slika prikazuje ERA model i sve entitete sa pripadnim vezama koje je p
 </a>
 ### 2.5.2. Okidači u bazi podataka(Valentina Tucelj)
 U bazi podataka biti će kreiran okidač nad tablicom dani_odgovori koji se aktivirana nakon svakog dodavanja novog zapisa u tablicu i na temelju danog odgovora (koji može biti točan +1 bod ili netočan +0 bodova) izračunava i ažurira rezultat iz tablice izabrao za pokušaj rješavanja kviza koji je trenutno u tijeku.
-### 2.6. Arhitektura sustava(Valentina Tucelj)
+## 2.6. Arhitektura sustava(Valentina Tucelj)
+Sljedeća slika prikazuje arhitekturu sustava što uključuje osnovne komponente sustava i njihovu međusobnu povezanost. Internetska veza, točnije PC ili laptop spojen na internetsku vezu su bitni da se aplikacija može povezivati i pristupati bazi koja se nalazi na udaljenom serveru. Aplikacija je dostupna na PC - osobnom računalu ili laptopu, nije podržana na mobitelima.<br/>
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/arhitektura.png" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/arhitektura.png" />
+</a>
+## 2.7. Korištenje aplikacije(Valentina Tucelj)
+Aplikacija podržava četiri različita tipa korisnika i svaki od njih ima pristup određenim funkcionalnostima stoga je u nastavku pomoću dijagrama slučajeva korištenja za svaki tip korisnika prikazano kako bi koristio aplikaciju da postigne određeni cilj ili obavi neki posao koji je za njega predviđen. Dijagram slučajeva korištenja opisuje što sustav radi, ali s motrišta vanjskog promatrača i nije bitno kako sustav funkcionira iznutra. Svi dijagrami korištenja izrađeni su u online alatu Visual Paradigm.
+### Korištenje aplikacije - učenik
+Učesnik _Učenik_ može aktivirati tri različita slučaja korištenja. Aktiviranjem slučaja korištenja _Prijava_ učesnik ima mogućnost prijave u sustav čime mu se omogućava aktivacija preostala dva slučaja korištenja. Prilikom prijave kontrola se predaje slučaju korištenja _Provjera podataka_ koja zatim u interakciji sa sporednim učesnikom _HotelDB_ koji je zapravo baza podataka na serveru, provjerava podatke koje je učesnik unio i na temelju njih ga prijavljuje s određenim tipom korisnika. Aktiviranje slučaja _Odabir kviza_ učesnik može odabrati razred, potom predmet, pa cjelinu i konačno kviz koji želi rješavati. Prilikom svakog od prije navedenih odabira kontrola se predaje slučaju korištenja _Ažuriraj popis_ koji zatim u interakciji sa sporednim učesnikom _HotelDB_ ažurira popis sljedećeg mogućeg odabira s obzirom na trenutni odabir. Zadnji slučaj koji učesnik _Učenik_ može aktivirati jest _Rješavanje kviza_. Rješavanje uključuje slučaj _Sljedeće pitanje_ budući da nakon svakog odgovorenog pitanja prelazi na sljedeće. _Prijava krivog pitanja_ je proširenje slučaja _Rješavanje kviza_ jer učesnik može prijaviti krivo pitanje ukoliko smatra da je to potrebno.<br/><br/>
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/ucenik_usecase.png" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/ucenik_usecase.png" />
+</a>
+### Korištenje aplikacije - nastavnik
+### Korištenje aplikacije - admin
+### Korištenje aplikacije - superadmin
