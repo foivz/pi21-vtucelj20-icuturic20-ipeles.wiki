@@ -38,3 +38,9 @@ Nastavnik može pogledati sva pitanja za pojedinu cjelinu (zajedno sa ponuđenim
 * GitHub (za dokumentiranje i verzioniranje koda)
 * Visual Paradigm (za izradu potrebnih dijagrama)
 * MS Project Professional 2019 (za izradu projektnog plana)
+
+***
+## Sadržaj
+1. [Projektna dokumentacija](https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/wiki/Projekta-dokumentacija)
+2. [Tehnička dokumentacija](https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/wiki/Tehni%C4%8Dka-dokumentacija)
+
