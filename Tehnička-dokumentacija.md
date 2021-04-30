@@ -120,8 +120,8 @@ Iznimke:<br/>
 * Ukoliko korisnik ne odabere nijedan od ponuđenih odgovora, a pritisne na gumb _Sljedeće pitanje_ sustav prikazuje poruku greške.
 
 Najprije ćemo još jednom prikazati kako je učesnik(u ovom slučaju bilo koji tip korisnika budući da svi imaju mogućnost aktivacije ovoj slučaja korištenja) u interakciji sa slučajem korištenja _Rješavanje kviza_. Učesnik nakon aktivacije slučaja korištenja ima mogućnost prijave krivog putanja, a slučaj uključuje prelazak na sljedeće pitanja i slanje rezultata u obliku PDF-a na mail.<br/><br/>
-<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/korisnikrjesavanjekvizausecase.png" target="_blank">
-  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/korisnikrjesavanjekvizausecase.png" />
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/rjesavanjekvizausecase.png" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/rjesavanjekvizausecase.png" />
 </a><br/><br/>
 
 Inicijalna verzija dizajna forme za _Rješavanje kviza_ prikazana je sljedećom slikom. Za svako novo dohvaćeno pitanje forma se ne mijenja već samo vrijednosti labele za pitanje i radiobuttona za odgovore.<br/><br/>
@@ -143,7 +143,7 @@ Dijagram klasa za ovaj slučaj korištenja prikazan je na sljedećoj slici.<br/>
 <a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/rjesavanjekvizaclass.png" target="_blank">
   <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/rjesavanjekvizaclass.png" />
 </a><br/><br/>
-## 2.9. Detaljna specifikacija popis učenika - dodavanje/brisanje(Valentina Tucelj)
+## 2.9. Detaljna specifikacija popis učenika - dodavanje/brisanje učenika(Valentina Tucelj)
 U ovom dijelu bit će detaljno razrađen slučaj korištenja _Popis učenika_ koji je prikazan na dijagramima slučajeva korištenja za sve tipove korisnika osim za tip učenik.
 ### 2.9.1. Naziv
 UC2. _Popis učenika_
@@ -161,5 +161,30 @@ Iznimke:<br/>
 Najprije ćemo još jednom prikazati kako je učesnik(u ovom slučaju bilo koji tip korisnika budući osim učenika) u interakciji sa slučajem korištenja _Popis učenika_. Učesnik nakon aktivacije slučaja korištenja ima mogućnost dodavanja novog učenika ili brisanja postojećeg.<br/><br/>
 <a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/popisucenikausecase.png" target="_blank">
   <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/popisucenikausecase.png" />
+</a><br/><br/>
+
+Inicijalna verzija dizajna forme za _Popis učenika_ prikazana je sljedećom slikom.<br/><br/>
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/popisucenikadizajn.PNG" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/popisucenikadizajn.PNG" />
+</a><br/><br/>
+
+Inicijalna verzija dizajna forme za _Dodaj novog učenika_ prikazana je sljedećom slikom.<br/><br/>
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/dodajnovogucenikadizajn.PNG" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/dodajnovogucenikadizajn.PNG" />
+</a><br/><br/>
+
+Sljedeći dijagram aktivnosti opisuje unutarnju logiku slučaja korištenja _Popis učenika_ i odnos između korisnika, desktop aplikacije i baze podataka.<br/><br/>
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/popisucenikaaktivnost.png" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/popisucenikaaktivnost.png" />
+</a><br/><br/>
+
+Za još bolje shvaćanje unutarnje logike slučaja korištenja _Dodaj novog učenika_ dan je i dijagram slijeda za ovaj slučaj korištenja.<br/><br/>
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/dodajucenikaslijed.png" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/dodajucenikaslijed.png" />
+</a><br/><br/>
+
+Dijagram klasa za slučaj korištenja _Dodaj novog učenika_ prikazan je na sljedećoj slici.<br/><br/>
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/dodajucenikaclass.png" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/dodajucenikaclass.png" />
 </a><br/><br/>
 ## 2.10. Detaljna specifikacija pregled pitanja i odgovora(Valentina Tucelj)
