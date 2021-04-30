@@ -93,15 +93,50 @@ Učesnik _Nastavnik_ može aktivirati šest različitih slučajeva korištenja. 
   <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/nastavnikusecase.png" />
 </a>
 ### 2.7.3. Korištenje aplikacije - admin
-Potreban opis<br/><br/>
+Učesnik _Admin_ može aktivirati sedam različita slučaja korištenja. Aktiviranjem slučaja korištenja _Prijava_ učesnik ima mogućnost prijave u sustav čime mu se omogućava aktivacija preostalih slučajeva korištenja. Prilikom prijave kontrola se predaje slučaju korištenja _Provjera podataka_ koja zatim u interakciji sa sporednim učesnikom _HotelDB_ koji je zapravo baza podataka na serveru, provjerava podatke koje je učesnik unio i na temelju njih ga prijavljuje s određenim tipom korisnika. Aktiviranje slučaja _Odabir kviza_ učesnik može odabrati razred, potom predmet, pa cjelinu i konačno kviz koji želi rješavati. Prilikom svakog od prije navedenih odabira kontrola se predaje slučaju korištenja _Ažuriraj popis_ koji zatim u interakciji sa sporednim učesnikom _HotelDB_ ažurira popis sljedećeg mogućeg odabira s obzirom na trenutni odabir. Zadnji slučaj koji učesnik _Učenik_ može aktivirati jest _Rješavanje kviza_. Rješavanje uključuje slučaj _Sljedeće pitanje_ budući da nakon svakog odgovorenog pitanja prelazi na sljedeće. _Prijava krivog pitanja_ je proširenje slučaja _Rješavanje kviza_ jer učesnik može prijaviti krivo pitanje ukoliko smatra da je to potrebno. Slučaj korištenja _Pregled pitanja i odgovora_ uključuje slučaj _Odaberi cjelinu_ budući da je potrebno definirati za koju cjelinu i koji kviz se žele pogledati pitanja te ima tri proširenja _Dodaj pitanja i odgovore_, _Ažuriraj pitanja i odgovore_ i _Obriši pitanje_. Učesnik _Admin_ ima mogućnost pregleda svih pitanja te može i dodavati nova pitanja zajedno sa ponuđenim odgovorima, ukoliko primijeti greške može ažurirati pitanja ili odgovore, ali isto tako može i obrisati kompletno pitanje. Sljedeći slučaj korištenja koji učesnik _Admin_ može aktivirati jest _Pregledaj statistiku_ koji ima proširenje _Izvezi PDF_ jer admin osim mogućnosti pregleda statistike za pojedinog učenika ili cijeli razred ima i mogućnost izvoza svih grafika i tablica u obliku PDF-a. Predzadnji slučaj korištenja kojeg učesnik _Admin_ može aktivirati je slučaj _Popis učenika_ gdje nastavnik ima popis svih svojih učenika te može dodati novog učenika (pri čemu mu dodjeljuje korisničko ime i lozinku te ih učenik dobiva na mail) ili obrisati postojećeg učenika. _Dodaj učenika_ i _Izbriši učenika_ su zapravo proširenja slučaja _Popis učenika_. Zadnji slučaj korištenja za admina je _Popis nastavnika_ i to je ujedno slučaj koji admin najviše koristi budući da je sve prethodno zapravo isto kao i kod nastavnika. Učesnik _Admin_ ima više prava nego _Nastavnik_ pa on uz sve funkcionalnosti nastavnika može i dodavati nove nastavnike ili brisati postojeće. Time su _Dodaj nastavnika_ i _Izbriši nastavnika_ proširenja slučaja _Popis nastavnika_.<br/><br/>
 <a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/adminusecase.png" target="_blank">
   <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/adminusecase.png" />
 </a>
 ### 2.7.4. Korištenje aplikacije - superadmin
-Potreban opis<br/><br/>
+Učesnik _Superadmin_ najviša je razina uloge u aplikaciji. Uza sve funkcionalnosti prethodnih učesnika, za učesnika _Superadmin_ postoji još slučaj korištenja _Dodaj školu_. _Superadmin_ dodavanjem nove škole i njezinog admina u sustav zapravo omogućuje da se aplikacija koristi u novoj školi pa samim time u više škola, a ne samo jednoj. Slučaj korištenja _Dodaj školu_ predaje kontrolu slučaju _Dodijeli admina_ koji je uključen u prvi slučaj korištenja jer svaka škola mora imati jednog zaduženog admina koji onda za tu školu dodaje nastavnike. Ukoliko u bazi još ne postoji korisnik koji će postati admin potrebno je dodati novog nastavnika koji će promjenom tipa korisnika postati admin, stoga je _Dodaj nastavnika_ proširenje slučaja _Dodijeli admina_<br/><br/>
 <a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/superadminusecase.png" target="_blank">
   <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/superadminusecase.png" />
 </a>
 ## 2.8. Detaljna specifikacija rješavanja kviza(Valentina Tucelj)
+U ovom dijelu bit će detaljno razrađen slučaj korištenja _Rješavanje kviza_ koji je prikazan na svim dijagramima slučajeva korištenja.
+### 2.8.1. Naziv
+UC1. _Rješavanje kviza_
+### 2.8.2. Opis
+Slučaj korištenja _Rješavanje kviza_ mogu aktivirati svi učesnici, ali predviđeno je da ga najviše koriste učesnici _Učenik_, ostalima je ovaj slučaj dostupan više iz razloga provjere da li sve radi kako bi trebalo. Nakon što _Učenik_ aktivira slučaj korištenja _Rješavanje kviza_ ima mogućnost **prijave krivog pitanja** i **prelaska na sljedeće pitanje**. Slučaj korištenja _Rješavanje kviza_ jednako se ponaša nakon aktivacije kod svih tipova učesnika.
+### 2.8.3. Scenarij _Rješavanje kviza_
+1. Korisnik pristupa formi za rješavanje kviza
+2. Sustav prikazuje prvo pitanje iz baze za odabran kviz
+3. Korisnik ima mogućnost odabira jednog točnog odgovora i prelaska na sljedeće pitanje pritiskom na gumb _Sljedeće pitanje_
+4. Sustav nakon svakog pritiska na gumb _Sljedeće pitanje_ prikazuje novo(sljedeće) pitanje iz baze za odabran kviz dok se ne dođe do kraja
+5. Ukoliko se dođe do zadnjeg pitanja nakon pritiska na gumb _Sljedeće pitanje_ korisnik dobiva poruku sa svojim rezultatom
+6. Na svakom pitanju korisniku je omogućena prijava krivog pitanja
+
+Iznimke:<br/>
+* Ukoliko korisnik ne odabere nijedan od ponuđenih odgovora, a pritisne na gumb _Sljedeće pitanje_ sustav prikazuje poruku greške
+
+Najprije ćemo još jednom prikazati kako je učesnik(u ovom slučaju bilo koji tip korisnika budući da svi imaju mogućnost aktivacije ovoj slučaja korištenja) u interakciji sa slučajem korištenja _Rješavanje kviza_. Učesnik nakon aktivacije slučaja korištenja ima mogućnost prijave krivog putanja, a slučaj uključuje prelazak na sljedeće pitanja i slanje rezultata u obliku PDF-a na mail.<br/><br/>
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/korisnikrjesavanjekvizausecase.png" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/korisnikrjesavanjekvizausecase.png" />
+</a><br/><br/>
+
+Inicijalna verzija dizajna forme za _Rješavanje kviza_ prikazana je sljedećom slikom. Za svako novo dohvaćeno pitanje forma se ne mijenja već samo vrijednosti labele za pitanje i radiobuttona za odgovore.<br/><br/>
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/rje%C5%A1avanjekvizaform.PNG" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/rje%C5%A1avanjekvizaform.PNG" />
+</a><br/><br/>
+
+Sljedeći dijagram aktivnosti opisuje unutarnju logiku slučaja korištenja _Rješavanje kviza_ i odnos između korisnika, desktop aplikacije i baze podataka.<br/><br/>
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/rje%C5%A1avanjekvizaaktivnost.png" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/rje%C5%A1avanjekvizaaktivnost.png" />
+</a><br/><br/>
+
+Za još bolje shvaćanje unutarnje logike slučaja korištenja _Rješavanje kviza_ dan je i dijagram slijeda za ovaj slučaj korištenja.<br/><br/>
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/rjesavanjekvizaslijed.vpd.png" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/rjesavanjekvizaslijed.vpd.png" />
+</a><br/><br/>
 ## 2.9. Detaljna specifikacija popis učenika - dodavanje/brisanje(Valentina Tucelj)
 ## 2.10. Detaljna specifikacija pregled pitanja i odgovora(Valentina Tucelj)
