@@ -117,7 +117,7 @@ Slučaj korištenja _Rješavanje kviza_ mogu aktivirati svi učesnici, ali predv
 6. Na svakom pitanju korisniku je omogućena prijava krivog pitanja
 
 Iznimke:<br/>
-* Ukoliko korisnik ne odabere nijedan od ponuđenih odgovora, a pritisne na gumb _Sljedeće pitanje_ sustav prikazuje poruku greške
+* Ukoliko korisnik ne odabere nijedan od ponuđenih odgovora, a pritisne na gumb _Sljedeće pitanje_ sustav prikazuje poruku greške.
 
 Najprije ćemo još jednom prikazati kako je učesnik(u ovom slučaju bilo koji tip korisnika budući da svi imaju mogućnost aktivacije ovoj slučaja korištenja) u interakciji sa slučajem korištenja _Rješavanje kviza_. Učesnik nakon aktivacije slučaja korištenja ima mogućnost prijave krivog putanja, a slučaj uključuje prelazak na sljedeće pitanja i slanje rezultata u obliku PDF-a na mail.<br/><br/>
 <a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/korisnikrjesavanjekvizausecase.png" target="_blank">
@@ -135,8 +135,31 @@ Sljedeći dijagram aktivnosti opisuje unutarnju logiku slučaja korištenja _Rje
 </a><br/><br/>
 
 Za još bolje shvaćanje unutarnje logike slučaja korištenja _Rješavanje kviza_ dan je i dijagram slijeda za ovaj slučaj korištenja.<br/><br/>
-<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/rjesavanjekvizaslijed.vpd.png" target="_blank">
-  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/rjesavanjekvizaslijed.vpd.png" />
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/rjesavanjekvizaslijed%20(2).png" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/rjesavanjekvizaslijed%20(2).png" />
+</a><br/><br/>
+
+Dijagram klasa za ovaj slučaj korištenja prikazan je na sljedećoj slici.<br/><br/>
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/rjesavanjekvizaclass.png" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/rjesavanjekvizaclass.png" />
 </a><br/><br/>
 ## 2.9. Detaljna specifikacija popis učenika - dodavanje/brisanje(Valentina Tucelj)
+U ovom dijelu bit će detaljno razrađen slučaj korištenja _Popis učenika_ koji je prikazan na dijagramima slučajeva korištenja za sve tipove korisnika osim za tip učenik.
+### 2.9.1. Naziv
+UC2. _Popis učenika_
+### 2.9.2. Opis
+Slučaj korištenja _Popis učenika_ mogu aktivirati svi učesnici osim učesnika _Učenik_, ali predviđeno je da ga najviše koriste učesnici _Nastavnik_, ostalima je ovaj slučaj dostupan više iz razloga provjere da li sve radi kako bi trebalo. Nakon što _Nastavnik_ aktivira slučaj korištenja _Popis učenika_ vidi popis svih učenika te ima mogućnost **dodavanja učenika** i **brisanja učenika**. Slučaj korištenja _Popis učenika_ jednako se ponaša nakon aktivacije kod svih tipova učesnika koji mogu aktivirati ovaj slučaj korištenja.
+### 2.9.3. Scenarij _Popis učenika_
+1. Korisnik pristupa formi sa popisom učenika
+2. Sustav prikazuje sve učenike
+3. Korisnik ima mogućnost dodavanja novog učenika ili brisanja postojećeg tako da ga odabere
+4. Ako korisnik želi dodati novog učenika otvara mu se forma za dodavanje novog učenika
+
+Iznimke:<br/>
+* Ukoliko korisnik ne odabere nijednog učenika, a pritisne gumb _Obriši učenika_ sustav prikazuje poruku greške.
+
+Najprije ćemo još jednom prikazati kako je učesnik(u ovom slučaju bilo koji tip korisnika budući osim učenika) u interakciji sa slučajem korištenja _Popis učenika_. Učesnik nakon aktivacije slučaja korištenja ima mogućnost dodavanja novog učenika ili brisanja postojećeg.<br/><br/>
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/popisucenikausecase.png" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/popisucenikausecase.png" />
+</a><br/><br/>
 ## 2.10. Detaljna specifikacija pregled pitanja i odgovora(Valentina Tucelj)
