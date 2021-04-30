@@ -158,7 +158,7 @@ Slučaj korištenja _Popis učenika_ mogu aktivirati svi učesnici osim učesnik
 Iznimke:<br/>
 * Ukoliko korisnik ne odabere nijednog učenika, a pritisne gumb _Obriši učenika_ sustav prikazuje poruku greške.
 
-Najprije ćemo još jednom prikazati kako je učesnik(u ovom slučaju bilo koji tip korisnika budući osim učenika) u interakciji sa slučajem korištenja _Popis učenika_. Učesnik nakon aktivacije slučaja korištenja ima mogućnost dodavanja novog učenika ili brisanja postojećeg.<br/><br/>
+Najprije ćemo još jednom prikazati kako je učesnik(u ovom slučaju bilo koji tip korisnika osim učenika) u interakciji sa slučajem korištenja _Popis učenika_. Učesnik nakon aktivacije slučaja korištenja ima mogućnost dodavanja novog učenika ili brisanja postojećeg.<br/><br/>
 <a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/popisucenikausecase.png" target="_blank">
   <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/popisucenikausecase.png" />
 </a><br/><br/>
@@ -201,3 +201,23 @@ Slučaj korištenja _Pregled pitanja i odgovora_ mogu aktivirati svi učesnici o
 
 Iznimke:<br/>
 * Ukoliko korisnik ne odabere nijedno pitanje, a pritisne gumb _Obriši pitanje_ sustav prikazuje poruku greške.
+
+Najprije ćemo još jednom prikazati kako je učesnik(u ovom slučaju bilo koji tip korisnika osim učenika) u interakciji sa slučajem korištenja _Pregled pitanja i odgovora_. Učesnik nakon aktivacije slučaja korištenja ima mogućnost dodavanja novog pitanja, ažuriranja ili brisanja postojećeg.<br/><br/>
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/pregledpitanjaiodgovorausecase.png" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/pregledpitanjaiodgovorausecase.png" />
+</a><br/><br/>
+
+Inicijalna verzija dizajna forme za _Pregled pitanja i odgovora_ prikazana je sljedećom slikom.<br/><br/>
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/pregledpitanjadizajn.PNG" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/pregledpitanjadizajn.PNG" />
+</a><br/><br/>
+
+Sljedeći dijagram aktivnosti opisuje unutarnju logiku slučaja korištenja _Pregled pitanja i odgovora_ i odnos između korisnika, desktop aplikacije i baze podataka.<br/><br/>
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/pegledpitanjaaktivnost.png" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/pegledpitanjaaktivnost.png" />
+</a><br/><br/>
+
+Dijagram klasa za slučaj korištenja _Pregled pitanja i odgovora_ prikazan je na sljedećoj slici.<br/><br/>
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/pregledpitanjaclass.png" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/pregledpitanjaclass.png" />
+</a><br/><br/>
