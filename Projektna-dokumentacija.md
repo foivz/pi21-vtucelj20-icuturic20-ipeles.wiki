@@ -14,9 +14,7 @@ Kao referenca za odabir metodike razvoja korištena je knjiga [Software Methodol
 
 # Terminski plan projekta
 (Irena Peleš)  
-Terminski plan projekta izradili smo pomoću aplikacije Microsoft Project. Nakon formiranja tima, prvi sastanak se održao 4. ožujka 2021. godine. S radom na projektu započeli smo nakon odabira teme, a to je 9. ožujka Planiramo obaviti sva potrebna testiranja do 11. lipnja i završiti projekt 15. lipnja 2021. godine. Članovi tima su Valentina Tucelj i Irena Peleš i planiramo u roku od otprilike 2 mjeseca izraditi aplikaciju koja je namijenjena učiteljima i učenicima viših škola i koja će im omogućiti ispitati provjeru znanja putem kviza.  
-
-Od opreme koju koristimo za izradu projekta su stolno računalo, 2 prijenosna računala, 1 printer i 1 projektor koji će služiti na prezentiranju projekta i sastancima s mentorom.
+Terminski plan projekta izradili smo pomoću aplikacije Microsoft Project. Nakon formiranja tima, prvi sastanak se održao 4. ožujka 2021. godine. S radom na projektu započeli smo nakon odabira teme, a to je 9. ožujka Planiramo obaviti sva potrebna testiranja do 11. lipnja i završiti projekt 15. lipnja 2021. godine. Članovi tima su Valentina Tucelj i Irena Peleš i planiramo u roku od otprilike 2 mjeseca izraditi aplikaciju koja je namijenjena učiteljima i učenicima viših škola i koja će im omogućiti ispitati provjeru znanja putem kviza.
 
 U nastavku je detaljan prikaz aktivnosti koje će se provoditi tijekom izrade projekta.
 
@@ -25,5 +23,15 @@ U nastavku je detaljan prikaz aktivnosti koje će se provoditi tijekom izrade pr
 ![Gantogram dijagram](https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/b11fc26f4730225c558db90770bdd237c221c7bc/Documentation/Gantogram.png)
 
 ## Resursi
+
+Od opreme koju koristimo za izradu projekta su stolno računalo, 2 prijenosna računala, 1 printer i 1 projektor koji će služiti na prezentiranju projekta i sastancima s mentorom.
+
 ## Proračun projekta
+(Irena Peleš)  
+
+Također pomoću alata Microsoft Project izradili smo i troškovnik projekta. Članovi tima prosječno rade na projektu 4h za jednostavnije, 6h dnevno za zahtjevnije zadatke, a 8 sati dnevno tijekom pisanja koda. Cijena po satu je 65,00 kn, a podrazumijeva se da tim sve zadatke obavlja zajedno. Tim će ukupno u projekt uložiti oko 446 radnih sati, čija cijena na kraju iznosi 57 980,00 kn.  
+Na slici ispod prikazana je cijena za izvršavanje pojedinih aktivnosti, kao i utrošeno vrijeme u satima.
+
+![Proračun projekta]()
+
 ## Ponuda naručitelju
