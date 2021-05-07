@@ -14,7 +14,11 @@ Kao referenca za odabir metodike razvoja korištena je knjiga [Software Methodol
 
 # Terminski plan projekta
 (Irena Peleš)  
-U nastavku je detaljan prikaz pojedine faze projekta kroz aktivnosti koje su karakteristične za svaku od faza. 
+Terminski plan projekta izradili smo pomoću aplikacije Microsoft Project. Nakon formiranja tima, prvi sastanak se održao 4. ožujka 2021. godine. S radom na projektu započeli smo nakon odabira teme, a to je 9. ožujka Planiramo obaviti sva potrebna testiranja do 11. lipnja i završiti projekt 15. lipnja 2021. godine. Članovi tima su Valentina Tucelj i Irena Peleš i planiramo u roku od otprilike 2 mjeseca izraditi aplikaciju koja je namijenjena učiteljima i učenicima viših škola i koja će im omogućiti ispitati provjeru znanja putem kviza.  
+
+Od opreme koju koristimo za izradu projekta su stolno računalo, 2 prijenosna računala, 1 printer i 1 projektor koji će služiti na prezentiranju projekta i sastancima s mentorom.
+
+U nastavku je detaljan prikaz aktivnosti koje će se provoditi tijekom izrade projekta.
 
 ![Gantogram tablica](https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/b11fc26f4730225c558db90770bdd237c221c7bc/Documentation/Gantogram%20tablica.png)  
 
