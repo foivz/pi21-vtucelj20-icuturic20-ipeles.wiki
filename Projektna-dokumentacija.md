@@ -1,4 +1,7 @@
-# O projektu
+# O projektu  
+(Irena Peleš)  
+
+Projekt izrađujemo za učitelje i učenike viših razreda osnovnih škola kako bi učitelji na jednostavan način mogli provjeriti znanje svojih učenika, a i kako bi učenici imali jasan uvid u vlastiti napredak. To je aplikacija u kojoj učitelji mogu kreirati pitanja za pojedine cjeline nekog predmeta, koja bi učenici rješavali u obliku kviza za provjeru znanja. Svaki pokušaj rješavanja se sprema na određeno mjesto i dostupan je i učiteljima i učenicima kako bi imali evidenciju ostvarenih rezultata. Projekt je namijenjen za uporabu u više škola i više razreda. 
 
 # Metodike razvoja softvera
 (Irena Peleš)  
