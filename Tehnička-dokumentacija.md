@@ -221,3 +221,26 @@ Dijagram klasa za slučaj korištenja _Pregled pitanja i odgovora_ prikazan je n
 <a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/pregledpitanjaclass.png" target="_blank">
   <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/pregledpitanjaclass.png" />
 </a><br/><br/>
+
+
+
+
+## 2.11. Detaljna specifikacija dodaj školu - dodavanje/brisanje moderatora/admina škole  
+(Irena Peleš)
+U nastavku će biti prikazan detaljno razrađen slučaj korištenja Dodaj školu koji je namijenjen učesniku Superadmin.
+### 2.11.1. Naziv
+_Dodaj školu_
+### 2.11.2. Opis
+Slučaj korištenja _Dodaj školu_ može aktivirati samo učesnik _Superadmin_ koji ima najvišu razinu uloge u aplikaciji. _Superadmin_ ima mogućnost dodavanja nove škole i njezinog admina u sustav čime je omogućeno da sustav koristi više škola. Slučaj korištenja _Dodaj školu_ veže se na slučaj _Dodaj admina_ koji je uključen u prvi slučaj korištenja. To znači da svaka škola koju _Superadmin_ doda mora imati pripadnog _Admina_ koji je zadužen za tu školu. _Admin_ potom dodaje _Nastavnike_. Ukoliko u bazi još ne postoji korisnik koji će postati _Admin_, potrebno je dodati novog _Nastavnika_ koji će promjenom tipa korisnika postati _Admin_, stoga je _Dodaj nastavnika_ proširenje slučaja _Dodijeli admina_.
+### 2.11.3. Scenarij _Dodaj školu_
+1. Korisnik (Superadmin) pristupa formi _Dodaj školu_
+2. Sustav prikazuje sve škole
+3. Korisnik ima mogućnost dodavanja nove škole ili brisanje postojeće odabirom na nju
+4. Ako korisnik želi dodati novu školu otvara mu se forma za dodavanje nove škole
+5. Superadmin školi dodjeljuje admina ili nastavnika kojeg kasnije mijenja u admina
+
+
+Najprije ćemo prikazati odnos učesnika (u  ovom slučaju to je Superadmin) i slučaja korištenja Dodaj školu. Učesnik nakon aktivacije slučaja korištenja ima mogućnost dodavanja nove škole i admina pripadne škole.<br/><br/>
+<a href="Documentation/dodajskoluusecase.vpd.png" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/c7c2c3b97c18dc7c79fe62b471a4f53d6b15e39d/Documentation/dodajskoluusecase.vpd.png" />
+</a><br/><br/>
