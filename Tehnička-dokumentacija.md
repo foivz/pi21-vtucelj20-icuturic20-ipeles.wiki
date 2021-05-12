@@ -189,11 +189,11 @@ Dijagram klasa za slučaj korištenja _Dodaj novog učenika_ prikazan je na slje
 </a><br/><br/>
 ## 2.10. Detaljna specifikacija pregled pitanja i odgovora(Valentina Tucelj)
 U ovom dijelu bit će detaljno razrađen slučaj korištenja _Pregled pitanja i odgovora_ koji je prikazan na dijagramima slučajeva korištenja za sve tipove korisnika osim za tip učenik.
-### 2.9.1. Naziv
+### 2.10.1. Naziv
 UC2. _Pregled pitanja i odgovora_
-### 2.9.2. Opis
+### 2.10.2. Opis
 Slučaj korištenja _Pregled pitanja i odgovora_ mogu aktivirati svi učesnici osim učesnika _Učenik_, ali predviđeno je da ga najviše koriste učesnici _Nastavnik_, ostalima je ovaj slučaj dostupan više iz razloga provjere da li sve radi kako bi trebalo. Nakon što _Nastavnik_ aktivira slučaj korištenja _Pregled pitanja i odgovora_ vidi popis svih pitanja cjeline koju je prethodno odabrao te ima mogućnost **dodavanja pitanja i odgovora**, **ažuriranja pitanja i odgovora** i **brisanja pitanja** pa se time obrišu i pripadni ponuđeni odgovori. Slučaj korištenja _Pregled pitanja i odgovora_ jednako se ponaša nakon aktivacije kod svih tipova učesnika koji mogu aktivirati ovaj slučaj korištenja.
-### 2.9.3. Scenarij _Pregled pitanja i odgovora_
+### 2.10.3. Scenarij _Pregled pitanja i odgovora_
 1. Korisnik bira cjelinu za koju želi pogledati pitanja
 2. Korisniku se prikazuje forma s popisom pitanja i odgovora
 3. Korisnik ima mogućnost dodavanja novog pitanja, brisanja ili ažuriranja postojećeg tako da ga odabere
