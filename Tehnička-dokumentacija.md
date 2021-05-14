@@ -241,12 +241,12 @@ Slučaj korištenja _Dodaj školu_ može aktivirati samo učesnik _Superadmin_ k
 
 
 Najprije ćemo prikazati odnos učesnika (u  ovom slučaju to je Superadmin) i slučaja korištenja Dodaj školu. Učesnik nakon aktivacije slučaja korištenja ima mogućnost dodavanja nove škole i admina pripadne škole.<br/><br/>
-<a href="Documentation/dodajskoluusecase.vpd.png" target="_blank">
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/dodajskoluusecase.vpd.png" target="_blank">
   <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/c7c2c3b97c18dc7c79fe62b471a4f53d6b15e39d/Documentation/dodajskoluusecase.vpd.png"/>
 </a><br/><br/>  
 
 Dijagram klasa za ovaj slučaj korištenja prikazan je na sljedećoj slici.<br/><br/>
-<a href="Documentation/dodajskoluclass.png" target="_blank">
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/dodajskoluclass.png" target="_blank">
   <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/4d7569a698196e406707f2531d6e8ce33811a547/Documentation/dodajskoluclass.png" />
 </a><br/><br/>
 
@@ -268,11 +268,11 @@ Zadnji slučaj koji učesnik _Učenik_ može aktivirati jest _Rješavanje kviza_
 
 
 Najprije ćemo prikazati odnos učesnika (u  ovom slučaju to je _Učenik_) i slučaja korištenja _Prijavi krivo pitanje_. Učesnik nakon aktivacije slučaja korištenja ima mogućnost prijave krivog pitanja koje šalje _Nastavniku_.<br/><br/>
-<a href="Documentation/prijavakrivogpitanjausecase.png" target="_blank">
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/prijavakrivogpitanjausecase.png" target="_blank">
   <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/24dfe03c261f37f76bf1eb5e308a9cbd86fb1308/Documentation/prijavakrivogpitanjausecase.png"/>
 </a><br/><br/>  
 
 Dijagram klasa za ovaj slučaj korištenja prikazan je na sljedećoj slici.<br/><br/>
-<a href="" target="_blank">
-  <img src="" />
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/prijavakrivogpitanjaclass.png" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/e73a5b04b04b67eee00cd88a9269ddf27b8b7f36/Documentation/prijavakrivogpitanjaclass.png" />
 </a><br/><br/>
