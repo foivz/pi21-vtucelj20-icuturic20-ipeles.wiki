@@ -41,6 +41,6 @@ Nastavnik može pogledati sva pitanja za pojedinu cjelinu (zajedno sa ponuđenim
 
 ***
 ## Sadržaj
-1. [Projektna dokumentacija](https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/wiki/Projekta-dokumentacija)
+1. [Projektna dokumentacija](https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/wiki/Projektna-dokumentacija)
 2. [Tehnička dokumentacija](https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/wiki/Tehni%C4%8Dka-dokumentacija)
 
