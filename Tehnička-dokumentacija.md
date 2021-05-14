@@ -241,8 +241,8 @@ Slučaj korištenja _Dodaj školu_ može aktivirati samo učesnik _Superadmin_ k
 
 
 Najprije ćemo prikazati odnos učesnika (u  ovom slučaju to je Superadmin) i slučaja korištenja Dodaj školu. Učesnik nakon aktivacije slučaja korištenja ima mogućnost dodavanja nove škole i admina pripadne škole.<br/><br/>
-<a href="Documentation/dodajskoluusecase.png" target="_blank">
-  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/c7c2c3b97c18dc7c79fe62b471a4f53d6b15e39d/Documentation/dodajskoluusecase.png"/>
+<a href="Documentation/dodajskoluusecase.vpd.png" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/c7c2c3b97c18dc7c79fe62b471a4f53d6b15e39d/Documentation/dodajskoluusecase.vpd.png"/>
 </a><br/><br/>  
 
 Dijagram klasa za ovaj slučaj korištenja prikazan je na sljedećoj slici.<br/><br/>
