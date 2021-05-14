@@ -256,11 +256,11 @@ Dijagram klasa za ovaj slučaj korištenja prikazan je na sljedećoj slici.<br/>
 ## 2.12. Detaljna specifikacija rješavanje kviza - Prijava krivog pitanja 
 (Irena Peleš)
 U nastavku će biti prikazan detaljno razrađen slučaj korištenja _Prijava krivog pitanja_ koji je namijenjen učesniku _Učenik_.
-### 2.11.1. Naziv
+### 2.12.1. Naziv
 _Prijava krivog pitanja_
-### 2.11.2. Opis
+### 2.12.2. Opis
 Zadnji slučaj koji učesnik _Učenik_ može aktivirati jest _Rješavanje kviza_. Rješavanje uključuje slučaj _Sljedeće pitanje_ budući da nakon svakog odgovorenog pitanja prelazi na sljedeće. _Prijava krivog pitanja_ je proširenje slučaja _Rješavanje kviza_ jer učesnik može prijaviti krivo pitanje ili ponuđene odgovore ukoliko smatra da je to potrebno.
-### 2.11.3. Scenarij _Prijavi krivo pitanje_
+### 2.12.3. Scenarij _Prijavi krivo pitanje_
 1. Učenik pristupa formi _Rješavanje kviza_
 2. Sustav prikazuje kviz koji je trenutno dostupan za rješavanje i sve do sad riješene kvizove
 3. _Učenik_ ima mogućnost prelaska na sljedeće pitanje, prijave krivog pitanja i slanje PDF-a
