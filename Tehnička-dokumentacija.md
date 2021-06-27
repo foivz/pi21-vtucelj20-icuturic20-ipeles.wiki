@@ -61,10 +61,13 @@ Svi podaci potrebni za realizaciju slučaja _Pregledavanje pitanja i odgovora_ p
 Uz funkcionalne zahtjeve koji opisuju kako aplikacija radi bitno je navesti i nefunkcionalne zahtjeve koji pokrivaju osobine sustava koje nisu navedene u funkcijskim zahtjevima, a bitne su za pravilno izvođenje aplikacije.<br/><br/>
 **Sigurnost**
 * svaki korisnik(osim superadmina) ima pristup samo onim korisnicima koji pripadaju istoj školi<br/>
+U našem slučaju sigurnost se odnosi na pristup. Osigurano je da unutar aplikacije korisnici imaju pristup samo elementima aplikacije koji su za njih namijenjeni. Unutar aplikacije postoje četiri vrste uloga: superadmin, admin, nastavnik i učenik. 
 
 **Dizajn**
 * svako sučelje dizajnirano je na način da korisnik ima što jednostavnije i intuitivno korištenje
+Korisničko sučelje za učenika razlikuje se od korisničkog sučelja za ostale uloge u aplikaciji. Svako sučelje sadrži izbornik s opcijama koje korisnika lagano vode kroz aplikaciju na način na koji je i zamišljeno.<br/>
 * postoji pomoć korisnicima kojoj je moguće pristupiti u svakom koraku<br/>
+
 
 **Skalabilnost**
 * sustav treba moći zadovoljavati sve zahtjeve i u slučaju povećanja broja korisnika<br/>
