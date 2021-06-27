@@ -21,6 +21,42 @@ F06 | Pregled pitanja i odgovora uz mogućnost brisanja | Nastavnik može pogled
 F07 | Dodavanje/brisanje nastavnika/admina pojedine škole | Superadmin može kreirati školu i njezinog admina i šalje svakom dodanom korisniku mail sa pristupnim podacima. Admin pojedine škole ima mogućnost dodavanja ili brisanja nastavnika. 
 F08 | Pregled statistike | Nastavnik ima uvid u uspjeh pojedinog učenika ili cijelog razreda za neku cjelinu u obliku tablica, grafova i sa mogućnosti izvoza datoteke u PDF-u. 
 F09 | Prijava krivog pitanja | Učenik na svakom pitanju ima mogućnost prijave krivo postavljenog pitanja ili krivo ponuđenih odgovora. 
+### 1.3.1. Detaljna specifikacija za F03 - rješavanje kviza
+Da bi učenik mogao krenuti s rješavanjem kviza potrebno je pomoću funkcionalnosti F02 odabrati željeni kviz i klikom na gumb Kreni potvrditi da je to kviz za koji se želi provjeriti svoje znanje. Sljedeća slika prikazuje ekrane koji su realizacija funkcionalnosti F02 i F03 te slijed koji je potrebno pratiti da bi se pokrenuo određen kviz. Nakon što se kviz pokrenut na svakom pitanju omogućena je prijava krivog pitanja ukoliko se uoči neka nelogičnost u pitanju ili ponuđenim odgovorima.<br/><br/>
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/odabirIKvizDizajn.PNG" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/odabirIKvizDizajn.PNG" />
+</a><br/><br/>
+Kviz se rješava na način da je na svako pitanje potrebno ponuditi jedan odgovor kao točan i nakon toga kliknuti na gumb Sljedeće pitanje. Kada se riješi cijeli kviz, tj. kad se dođe do zadnjeg pitanja i klikne se Sljedeće pitanje otvara se nova forma s prikazom svih pitanja, danih odgovora i konačnim rezultatom. Nakon pregleda potrebno je kliknuti na gumb Završi kojim se forme(Rješavanje kviza, pregled rezultat) zatvaraju i automatski se učeniku i zaduženom nastavniku šalje mail s prethodnim prikaz rezultat u obliku pdf-a. Sljedeća slika prikazuje rješavanje kviza, klik na Sljedeće pitanje kada se dođe do zadnjeg pitanja i otvaranje forme za pregled rezultata.<br/><br/>
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/zadnjePitanjeIPdfDizajn.PNG" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/zadnjePitanjeIPdfDizajn.PNG" />
+</a><br/><br/>
+Svi podaci potrebni za realizaciju slučaja _Rješavanje kviza_ prikazani su sljedećim isječkom ERA modela. Prikazane su samo tablice iz baze podataka koje su potrebne kod implementacije _Rješavanja kviza_. Podaci o ulogiranom korisniku i odabranom kvizu proslijeđeni su iz prethodnih formi.<br/><br/>
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/era_model_rjesavanje.png" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/era_model_rjesavanje.png" />
+</a><br/><br/>
+### 1.3.2. Detaljna specifikacija za F04 - dodavanje/brisanje učenika
+Funkcionalnost dodavanja ili brisanja učenika dio je slučaja korištenja _Pregledavanje učenika_. Pogled za pregled svih učenika za koje je prijavljen nastavnik zadužen omogućuje direktno brisanje učenika odabirom s popisa ili dodavanje novog učenika klikom na gumb Dodaj učenika prilikom čega se otvara novi pogled za dodavanje novog učenika. Sljedeća slika prikazuje ekrane koji su realizacija funkcionalnosti F04 te slijed koji je potrebno pratiti da bi se pokrenuo pogled za dodavanje novog učenika.<br/><br/>
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/popisPlusDodajDizajn.PNG" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/popisPlusDodajDizajn.PNG" />
+</a><br/><br/>
+Za dodavanje novog učenika potrebno je ispuniti sva polja na formi. Za kreiranje korisničkog imena i lozinke mogu se koristiti gumbovi Generiraj korisničko ime ili Generiraj lozinku koji generiraju korisničko ime ili lozinku te popunjavanju polja u kojima je potrebno upisati te podatke. Korisničko ime i lozinku moguće je i samostalno osmisliti i ručno upisati u tražena polja. Klikom na gumb Dodaj, učenik se dodaje u bazu te nastavnik prima poruku o (ne)uspješnom dodavanju. Sljedeća slika prikazuje dodavanje novog učenika, klik na Dodaj  i ispis poruke o uspješnom dodavanju.<br/><br/>
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/dodavanjePlusUspjesnoDizajn.PNG" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/dodavanjePlusUspjesnoDizajn.PNG" />
+</a><br/><br/>
+Svi podaci potrebni za realizaciju slučaja _Pregledavanje učenika_ prikazani su sljedećim isječkom ERA modela. Prikazane su samo tablice iz baze podataka koje su potrebne kod implementacije _Pregledavanja učenika_. Podaci o ulogiranom korisniku proslijeđeni su iz prethodnih formi.<br/><br/>
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/era_model_pregledavanje_ucenika.png" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/era_model_pregledavanje_ucenika.png" />
+</a><br/><br/>
+### 1.3.3. Detaljna specifikacija za F06 - pregledavanje pitanja i odgovora za pojedini kviz
+Pregledavanje pitanja i odgovora za pojedini kviz omogućuje brisanje nekog pitanja zajedno s odgovorima, ažuriranje pitanja i dodavanje novog pitanja.  Za pregled pitanja potrebno je najprije odabrati kviz za koji se pitanja žele pregledati. Sljedeća slika prikazuje ekrane koji su realizacija funkcionalnosti F06 te slijed koji je potrebno pratiti da bi se pokrenuo pregled pitanja i odgovora.<br/><br/>
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/pitanjaIOdgovoriDizajn.PNG" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/pitanjaIOdgovoriDizajn.PNG" />
+</a><br/><br/>
+Pitanje zajedno sa odgovorima moguće je obrisati na način da se odabere pitanje i klikne na gumb Obriši pitanje. Ažuriranje i dodavanje pitanja su zapravo funkcionalnost F05 te klik na Ažuriraj pitanje ili Dodaj novo pitanje vode na formu za dodavanje pitanja pri čemu se podaci popune automatski ukoliko je odabrano Ažuriraj pitanje.<br/><br/>
+Svi podaci potrebni za realizaciju slučaja _Pregledavanje pitanja i odgovora_ prikazani su sljedećim isječkom ERA modela. Prikazane su samo tablice iz baze podataka koje su potrebne kod implementacije _Pregledavanja pitanja i odgovora_. Podaci o ulogiranom korisniku, odabranom kvizu i nazivu odabrane cjeline proslijeđeni su iz prethodnih formi.
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/era_model_pregled_pitanja.png" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/era_model_pregled_pitanja.png" />
+</a><br/><br/>
 ## 1.4. Nefunkcionalni zahtjevi
 Uz funkcionalne zahtjeve koji opisuju kako aplikacija radi bitno je navesti i nefunkcionalne zahtjeve koji pokrivaju osobine sustava koje nisu navedene u funkcijskim zahtjevima, a bitne su za pravilno izvođenje aplikacije.<br/><br/>
 **Sigurnost**
