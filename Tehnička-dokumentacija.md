@@ -268,8 +268,8 @@ Dizajn forme za _Pregledavanje pitanja i odgovora_ prikazana je sljedećom sliko
 </a><br/><br/>
 
 Sljedeći dijagram aktivnosti opisuje unutarnju logiku slučaja korištenja _Pregledavanje pitanja i odgovora_ i odnos između korisnika, desktop aplikacije i baze podataka.<br/><br/>
-<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/pregleditanjaaktivnost.vpd.png" target="_blank">
-  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/pegledpitanjaaktivnost.vpd.png" />
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/pregledpitanjaaktivnost.vpd.png" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/pregledpitanjaaktivnost.vpd.png" />
 </a><br/><br/>
 
 Dijagram klasa za slučaj korištenja _Pregled pitanja i odgovora_ prikazan je na sljedećoj slici.<br/><br/>
