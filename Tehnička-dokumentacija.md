@@ -89,7 +89,7 @@ Ova aplikacija namijenjena je učenicima viših razreda osnovnih škola i njihov
 ## 2.2. Namjena dokumenta(Valentina Tucelj)
 Namjena dokumenta je što detaljnije razraditi i opisati svaku od ranije navedenih funkcionalnosti koje aplikacija podržava. S ciljem da ovaj dokument kasnije bude od pomoći programerima i onima koji će nastaviti s implementacijom aplikacije i njezinih dijelova, dokument će obuhvatiti sve bitne aspekte svake funkcionalnosti
 ## 2.3. Opseg projekta(Valentina Tucelj)
-Kako je već nekoliko puta navedeno, glavna funkcionalnost aplikacije jest rješavanje kviza za provjeru znanja od strane učenika. Nastavnicima je omogućeno dodavanje novih cjelina, ispita i pitanja, također mogu pratiti statistike učenika i njihovih pokušaja rješavanja. Za svaku školu postoji jedan admin koji je za tu školu zadužen i može toj školi dodavati nove nastavnike ili učenike. Također postoji i superadmin koji može kreirati nove škole i njihove admine tako da se aplikacija može koristi na više strana. Aplikacija će imati 4 različita početna korisnička sučelja, ovisno o tome da li se ulogirao superadmin, admin, nastavnik ili učenik. Sustav će se bazirati na centraliziranoj, relacijskoj bazi podataka.
+Kako je već nekoliko puta navedeno, glavna funkcionalnost aplikacije jest rješavanje kviza za provjeru znanja od strane učenika. Nastavnicima je omogućeno dodavanje novih cjelina, ispita i pitanja, također mogu pratiti statistike učenika i njihovih pokušaja rješavanja. Za svaku školu postoji jedan admin koji je za tu školu zadužen i može toj školi dodavati nove nastavnike ili učenike. Također postoji i superadmin koji može kreirati nove škole i njihove admine tako da se aplikacija može koristi na više strana. Aplikacija će imati 4 različita početna korisnička sučelja, ovisno o tome da li se ulogirao superadmin, admin, nastavnik ili učenik s time da su korisničko sučelje za nastavnika, admina i superadmina slična. Razlikuju se samo u elementima na formi koje određena uloga smije vidjeti. Sustav će se bazirati na centraliziranoj, relacijskoj bazi podataka.
 ## 2.4. Pohrana podataka aplikacije(Valentina Tucelj)
 Podaci će biti pohranjeni i centraliziranoj, relacijskoj bazi podataka koja će se nalaziti na serveru kolegija, PI server.
 ## 2.5. Specifični zahtjevi
@@ -116,7 +116,7 @@ Sljedeća slika prikazuje ERA model i sve entitete sa pripadnim vezama koje je p
   <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/era_model.png" />
 </a>
 ### 2.5.2. Okidači u bazi podataka(Valentina Tucelj)
-U bazi podataka biti će kreiran okidač nad tablicom dani_odgovori koji se aktivirana nakon svakog dodavanja novog zapisa u tablicu i na temelju danog odgovora (koji može biti točan +1 bod ili netočan +0 bodova) izračunava i ažurira rezultat iz tablice izabrao za pokušaj rješavanja kviza koji je trenutno u tijeku.
+U bazi podataka je kreiran okidač nad tablicom dani_odgovori koji se aktivirana nakon svakog dodavanja novog zapisa u tablicu i na temelju danog odgovora (koji može biti točan +1 bod ili netočan +0 bodova) izračunava i ažurira rezultat iz tablice izabrao za pokušaj rješavanja kviza koji je trenutno u tijeku.
 ## 2.6. Arhitektura sustava(Valentina Tucelj)
 Sljedeća slika prikazuje arhitekturu sustava što uključuje osnovne komponente sustava i njihovu međusobnu povezanost. Internetska veza, točnije PC ili laptop spojen na internetsku vezu su bitni da se aplikacija može povezivati i pristupati bazi koja se nalazi na udaljenom serveru. Aplikacija je dostupna na PC - osobnom računalu ili laptopu, nije podržana na mobitelima.<br/>
 <a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/arhitektura.png" target="_blank">
@@ -125,22 +125,22 @@ Sljedeća slika prikazuje arhitekturu sustava što uključuje osnovne komponente
 ## 2.7. Korištenje aplikacije(Valentina Tucelj)
 Aplikacija podržava četiri različita tipa korisnika i svaki od njih ima pristup određenim funkcionalnostima stoga je u nastavku pomoću dijagrama slučajeva korištenja za svaki tip korisnika prikazano kako bi koristio aplikaciju da postigne određeni cilj ili obavi neki posao koji je za njega predviđen. Dijagram slučajeva korištenja opisuje što sustav radi, ali s motrišta vanjskog promatrača i nije bitno kako sustav funkcionira iznutra. Svi dijagrami korištenja izrađeni su u online alatu Visual Paradigm.
 ### 2.7.1. Korištenje aplikacije - učenik
-Učesnik _Učenik_ može aktivirati tri različita slučaja korištenja. Aktiviranjem slučaja korištenja _Prijava_ učesnik ima mogućnost prijave u sustav čime mu se omogućava aktivacija preostala dva slučaja korištenja. Prilikom prijave kontrola se predaje slučaju korištenja _Provjera podataka_ koja zatim u interakciji sa sporednim učesnikom _KvizDB_ koji je zapravo baza podataka na serveru, provjerava podatke koje je učesnik unio i na temelju njih ga prijavljuje s određenim tipom korisnika. Aktiviranje slučaja _Odabir kviza_ učesnik može odabrati razred, potom predmet, pa cjelinu i konačno kviz koji želi rješavati. Prilikom svakog od prije navedenih odabira kontrola se predaje slučaju korištenja _Ažuriraj popis_ koji zatim u interakciji sa sporednim učesnikom _KvizDB_ ažurira popis sljedećeg mogućeg odabira s obzirom na trenutni odabir. Zadnji slučaj koji učesnik _Učenik_ može aktivirati jest _Rješavanje kviza_. Rješavanje uključuje slučaj _Sljedeće pitanje_ budući da nakon svakog odgovorenog pitanja prelazi na sljedeće. _Prijava krivog pitanja_ je proširenje slučaja _Rješavanje kviza_ jer učesnik može prijaviti krivo pitanje ukoliko smatra da je to potrebno.<br/><br/>
+Učesnik _Učenik_ može aktivirati tri različita slučaja korištenja. Aktiviranjem slučaja korištenja _Prijava_ učesnik ima mogućnost prijave u sustav čime mu se omogućava aktivacija preostala dva slučaja korištenja. Aktiviranje slučaja _Biranje kviza_ učesnik može odabrati razred, potom predmet, pa cjelinu i konačno kviz koji želi rješavati. Zadnji slučaj koji učesnik _Učenik_ može aktivirati jest _Rješavanje kviza_. _Prijava krivog pitanja_ je proširenje slučaja _Rješavanje kviza_ jer učesnik može prijaviti krivo pitanje ukoliko smatra da je to potrebno. _Rješavanje kviza_ uključuje _Pregledavanje danih odgovora i slanje pdf-a_<br/><br/>
 <a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/ucenikusecase.vpd.png" target="_blank">
   <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/ucenikusecase.vpd.png" />
 </a>
 ### 2.7.2. Korištenje aplikacije - nastavnik
-Učesnik _Nastavnik_ može aktivirati šest različitih slučajeva korištenja. Prva tri slučaja korištenja: _Prijava_, _Odabir kviza_ i _Rješavanje kviza_ identičnog su toka kao i kod učesnika _Učenik_. Slučaj korištenja _Pregled pitanja i odgovora_ uključuje slučaj _Odaberi cjelinu_ budući da je potrebno definirati za koju cjelinu i koji kviz se žele pogledati pitanja te ima tri proširenja _Dodaj pitanja i odgovore_, _Ažuriraj pitanja i odgovore_ i _Obriši pitanje_. Učesnik _Nastavnik_ ima mogućnost pregleda svih pitanja te može i dodavati nova pitanja zajedno sa ponuđenim odgovorima, ukoliko primijeti greške može ažurirati pitanja ili odgovore, ali isto tako može i obrisati kompletno pitanje. Sljedeći slučaj korištenja koji učesnik _Nastavnik_ može aktivirati jest _Pregledaj statistiku_ koji ima proširenje _Izvezi PDF_ jer nastavnik osim mogućnosti pregleda statistike za pojedinog učenika ili cijeli razred ima i mogućnost izvoza svih grafika i tablica u obliku PDF-a. Zadnji slučaj korištenja kojeg učesnik _Nastavnik_ može aktivirati je slučaj _Popis učenika_ gdje nastavnik ima popis svih svojih učenika te može dodati novog učenika (pri čemu mu nastavnik dodjeljuje korisničko ime i lozinku te ih učenik dobiva na mail) ili obrisati postojećeg učenika. _Dodaj učenika_ i _Izbriši učenika_ su zapravo proširenja slučaja _Popis učenika_. <br/><br/>
+Učesnik _Nastavnik_ može aktivirati šest različitih slučajeva korištenja. Prva tri slučaja korištenja: _Prijava_, _Biranje kviza_ i _Rješavanje kviza_ identičnog su toka kao i kod učesnika _Učenik_. Slučaj korištenja _Pregledavanje pitanja i odgovora_ uključuje slučaj _Biranje kviza za pregled_ budući da je potrebno definirati za koju cjelinu i koji kviz se žele pogledati pitanja te ima proširenje _Dodavanje pitanja i odgovora_. Učesnik _Nastavnik_ ima mogućnost pregleda svih pitanja te može i dodavati nova pitanja zajedno sa ponuđenim odgovorima, ukoliko primijeti greške može ažurirati pitanja ili odgovore, ali isto tako može i obrisati kompletno pitanje. Sljedeći slučaj korištenja koji učesnik _Nastavnik_ može aktivirati jest _Pregledavanje statistike_ koji ima proširenje _Kreiranje pdf-a_ jer nastavnik osim mogućnosti pregleda statistike za pojedinog učenika ili cijeli razred ima i mogućnost izvoza svih grafika i tablica u obliku PDF-a. Zadnji slučaj korištenja kojeg učesnik _Nastavnik_ može aktivirati je slučaj _Pregledavanje popisa učenika_ gdje nastavnik ima popis svih svojih učenika te može dodati novog učenika (pri čemu mu nastavnik dodjeljuje korisničko ime i lozinku te ih učenik dobiva na mail) ili obrisati postojećeg učenika. _Dodavanje učenika_ je proširenje slučaja _Pregledavanje popisa učenika_. <br/><br/>
 <a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/nastavnikusecase.vpd.png" target="_blank">
   <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/nastavnikusecase.vpd.png" />
 </a>
 ### 2.7.3. Korištenje aplikacije - admin
-Učesnik _Admin_ može aktivirati sedam različita slučaja korištenja. Aktiviranjem slučaja korištenja _Prijava_ učesnik ima mogućnost prijave u sustav čime mu se omogućava aktivacija preostalih slučajeva korištenja. Prilikom prijave kontrola se predaje slučaju korištenja _Provjera podataka_ koja zatim u interakciji sa sporednim učesnikom _KvizDB_ koji je zapravo baza podataka na serveru, provjerava podatke koje je učesnik unio i na temelju njih ga prijavljuje s određenim tipom korisnika. Aktiviranje slučaja _Odabir kviza_ učesnik može odabrati razred, potom predmet, pa cjelinu i konačno kviz koji želi rješavati. Prilikom svakog od prije navedenih odabira kontrola se predaje slučaju korištenja _Ažuriraj popis_ koji zatim u interakciji sa sporednim učesnikom _KvizDB_ ažurira popis sljedećeg mogućeg odabira s obzirom na trenutni odabir. Učesnik _Admin_ jošmože aktivirati _Rješavanje kviza_. Rješavanje uključuje slučaj _Sljedeće pitanje_ budući da nakon svakog odgovorenog pitanja prelazi na sljedeće. _Prijava krivog pitanja_ je proširenje slučaja _Rješavanje kviza_ jer učesnik može prijaviti krivo pitanje ukoliko smatra da je to potrebno. Slučaj korištenja _Pregled pitanja i odgovora_ uključuje slučaj _Odaberi cjelinu_ budući da je potrebno definirati za koju cjelinu i koji kviz se žele pogledati pitanja te ima tri proširenja _Dodaj pitanja i odgovore_, _Ažuriraj pitanja i odgovore_ i _Obriši pitanje_. Učesnik _Admin_ ima mogućnost pregleda svih pitanja te može i dodavati nova pitanja zajedno sa ponuđenim odgovorima, ukoliko primijeti greške može ažurirati pitanja ili odgovore, ali isto tako može i obrisati kompletno pitanje. Sljedeći slučaj korištenja koji učesnik _Admin_ može aktivirati jest _Pregledaj statistiku_ koji ima proširenje _Izvezi PDF_ jer admin osim mogućnosti pregleda statistike za pojedinog učenika ili cijeli razred ima i mogućnost izvoza svih grafika i tablica u obliku PDF-a. Predzadnji slučaj korištenja kojeg učesnik _Admin_ može aktivirati je slučaj _Popis učenika_ gdje nastavnik ima popis svih svojih učenika te može dodati novog učenika (pri čemu mu dodjeljuje korisničko ime i lozinku te ih učenik dobiva na mail) ili obrisati postojećeg učenika. _Dodaj učenika_ i _Izbriši učenika_ su zapravo proširenja slučaja _Popis učenika_. Zadnji slučaj korištenja za admina je _Popis nastavnika_ i to je ujedno slučaj koji admin najviše koristi budući da je sve prethodno zapravo isto kao i kod nastavnika. Učesnik _Admin_ ima više prava nego _Nastavnik_ pa on uz sve funkcionalnosti nastavnika može i dodavati nove nastavnike ili brisati postojeće. Time su _Dodaj nastavnika_ i _Izbriši nastavnika_ proširenja slučaja _Popis nastavnika_.<br/><br/>
+Učesnik _Admin_ može aktivirati sedam različita slučaja korištenja. Prvih šest identično je kao što ima učesnik _Nastavnik_. Učesnik _Admin_ ima više prava nego _Nastavnik_ pa on uz sve funkcionalnosti nastavnika može i dodavati nove nastavnike ili brisati postojeće. Time je _Dodavanje nastavnika_ proširenje slučaja _Pregledavanje popisa nastavnika_.<br/><br/>
 <a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/adminusecase.vpd.png" target="_blank">
   <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/adminusecase.vpd.png" />
 </a>
 ### 2.7.4. Korištenje aplikacije - superadmin
-Učesnik _Superadmin_ najviša je razina uloge u aplikaciji. Uza sve funkcionalnosti prethodnih učesnika, za učesnika _Superadmin_ postoji još slučaj korištenja _Dodaj školu_. _Superadmin_ dodavanjem nove škole i njezinog admina u sustav zapravo omogućuje da se aplikacija koristi u novoj školi pa samim time u više škola, a ne samo jednoj. Slučaj korištenja _Dodaj školu_ predaje kontrolu slučaju _Dodijeli admina_ koji je uključen u prvi slučaj korištenja jer svaka škola mora imati jednog zaduženog admina koji onda za tu školu dodaje nastavnike. Ukoliko u bazi još ne postoji korisnik koji će postati admin potrebno je dodati novog nastavnika koji će promjenom tipa korisnika postati admin, stoga je _Dodaj nastavnika_ proširenje slučaja _Dodijeli admina_<br/><br/>
+Učesnik _Superadmin_ najviša je razina uloge u aplikaciji. Uza sve funkcionalnosti prethodnih učesnika, za učesnika _Superadmin_ postoji još slučaj korištenja _Dodavanje škole_. _Superadmin_ dodavanjem nove škole i njezinog admina u sustav zapravo omogućuje da se aplikacija koristi u novoj školi pa samim time u više škola, a ne samo jednoj. _Dodavanje nastavnika_ proširenje je slučaja _Dodavanje škole_<br/><br/>
 <a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/superadminusecase.vpd.png" target="_blank">
   <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/superadminusecase.vpd.png" />
 </a>
@@ -161,66 +161,63 @@ Slučaj korištenja _Rješavanje kviza_ mogu aktivirati svi učesnici, ali predv
 Iznimke:<br/>
 * Ukoliko korisnik ne odabere nijedan od ponuđenih odgovora, a pritisne na gumb _Sljedeće pitanje_ sustav prikazuje poruku greške.
 
-Najprije ćemo još jednom prikazati kako je učesnik(u ovom slučaju bilo koji tip korisnika budući da svi imaju mogućnost aktivacije ovoj slučaja korištenja) u interakciji sa slučajem korištenja _Rješavanje kviza_. Učesnik nakon aktivacije slučaja korištenja ima mogućnost prijave krivog putanja i pregled danih odgovora sa slanjem rezultata u obliku PDF-a na mail i učeniku i zaduženom nastavniku.<br/><br/>
-<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/rjesavanjekvizausecase.png" target="_blank">
-  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/rjesavanjekvizausecase.png" />
+Najprije ćemo još jednom prikazati kako je učesnik(u ovom slučaju bilo koji tip korisnika budući da svi imaju mogućnost aktivacije ovoj slučaja korištenja) u interakciji sa slučajem korištenja _Rješavanje kviza_. Učesnik nakon aktivacije slučaja korištenja ima mogućnost prijave krivog pitanja i pregled danih odgovora sa slanjem rezultata u obliku PDF-a na mail i učeniku i zaduženom nastavniku.<br/><br/>
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/rjesavanjekvizausecase.vpd.png" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/rjesavanjekvizausecase.vpd.png" />
 </a><br/><br/>
 
-Inicijalna verzija dizajna forme za _Rješavanje kviza_ prikazana je sljedećom slikom. Za svako novo dohvaćeno pitanje forma se ne mijenja već samo vrijednosti labele za pitanje i radiobuttona za odgovore.<br/><br/>
-<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/rje%C5%A1avanjekvizaform.PNG" target="_blank">
-  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/rje%C5%A1avanjekvizaform.PNG" />
+Dizajn forme za _Rješavanje kviza_ prikazana je sljedećom slikom. Za svako novo dohvaćeno pitanje forma se ne mijenja već samo vrijednosti labele za pitanje i radiobuttona za odgovore.<br/><br/>
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/rjesavanjeKvizaDizajn.PNG" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/rjesavanjeKvizaDizajn.PNG" />
 </a><br/><br/>
 
 Sljedeći dijagram aktivnosti opisuje unutarnju logiku slučaja korištenja _Rješavanje kviza_ i odnos između korisnika, desktop aplikacije i baze podataka.<br/><br/>
-<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/rje%C5%A1avanjekvizaaktivnost.png" target="_blank">
-  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/rje%C5%A1avanjekvizaaktivnost.png" />
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/rjesavanjekvizaaktivnost.vpd.png" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/rjesavanjekvizaaktivnost.vpd.png" />
 </a><br/><br/>
 
 Za još bolje shvaćanje unutarnje logike slučaja korištenja _Rješavanje kviza_ dan je i dijagram slijeda za ovaj slučaj korištenja.<br/><br/>
-<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/rjesavanjekvizaslijed%20(2).png" target="_blank">
-  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/rjesavanjekvizaslijed%20(2).png" />
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/rjesavanjekvizaslijed.vpd.png" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/rjesavanjekvizaslijed.vpd.png" />
 </a><br/><br/>
 
 Dijagram klasa za ovaj slučaj korištenja prikazan je na sljedećoj slici.<br/><br/>
-<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/rjesavanjekvizaclass.png" target="_blank">
-  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/rjesavanjekvizaclass.png" />
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/rjesavanjekvizaclass.vpd.png" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/rjesavanjekvizaclass.vpd.png" />
 </a><br/><br/>
-## 2.9. Detaljna specifikacija popis učenika - dodavanje/brisanje učenika(Valentina Tucelj)
-U ovom dijelu bit će detaljno razrađen slučaj korištenja _Popis učenika_ koji je prikazan na dijagramima slučajeva korištenja za sve tipove korisnika osim za tip učenik.
+## 2.9. Detaljna specifikacija pregledavanje učenika - dodavanje/brisanje učenika(Valentina Tucelj)
+U ovom dijelu bit će detaljno razrađen slučaj korištenja _Pregledavanje učenika_ koji je prikazan na dijagramima slučajeva korištenja za sve tipove korisnika osim za tip učenik.
 ### 2.9.1. Naziv
-UC2. _Popis učenika_
+UC2. _Pregledavanje učenika_
 ### 2.9.2. Opis
-Slučaj korištenja _Popis učenika_ mogu aktivirati svi učesnici osim učesnika _Učenik_, ali predviđeno je da ga najviše koriste učesnici _Nastavnik_, ostalima je ovaj slučaj dostupan više iz razloga provjere da li sve radi kako bi trebalo. Nakon što _Nastavnik_ aktivira slučaj korištenja _Popis učenika_ vidi popis svih učenika te ima mogućnost **dodavanja učenika** i **brisanja učenika**. Slučaj korištenja _Popis učenika_ jednako se ponaša nakon aktivacije kod svih tipova učesnika koji mogu aktivirati ovaj slučaj korištenja.
-### 2.9.3. Scenarij _Popis učenika_
+Slučaj korištenja _Pregledavanje učenika_ mogu aktivirati svi učesnici osim učesnika _Učenik_, ali predviđeno je da ga najviše koriste učesnici _Nastavnik_, ostalima je ovaj slučaj dostupan više iz razloga provjere da li sve radi kako bi trebalo. Nakon što _Nastavnik_ aktivira slučaj korištenja _Pregledavanje učenika_ vidi popis svih učenika te ima mogućnost **dodavanja učenika** i **brisanja učenika**. Slučaj korištenja _Pregledavanje učenika_ jednako se ponaša nakon aktivacije kod svih tipova učesnika koji mogu aktivirati ovaj slučaj korištenja.
+### 2.9.3. Scenarij _Pregledavanje učenika_
 1. Korisnik pristupa formi sa popisom učenika
-2. Sustav prikazuje sve učenike
-3. Korisnik ima mogućnost dodavanja novog učenika ili brisanja postojećeg tako da ga odabere
-4. Ako korisnik želi dodati novog učenika otvara mu se forma za dodavanje novog učenika
+2. Sustav prikazuje sve učenike za koje je nastavnik zadužen
+3. Korisnik ima mogućnost dodavanja novog učenika ili brisanja postojećeg tako da ga odabere i klikne Obriši učenika
+4. Ako korisnik želi dodati novog učenika otvara mu se forma za dodavanje novog učenika nakon klika na Dodaj novog učenika
 
-Iznimke:<br/>
-* Ukoliko korisnik ne odabere nijednog učenika, a pritisne gumb _Obriši učenika_ sustav prikazuje poruku greške.
-
-Najprije ćemo još jednom prikazati kako je učesnik(u ovom slučaju bilo koji tip korisnika osim učenika) u interakciji sa slučajem korištenja _Popis učenika_. Učesnik nakon aktivacije slučaja korištenja ima mogućnost dodavanja novog učenika ili brisanja postojećeg.<br/><br/>
-<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/popisucenikausecase.png" target="_blank">
-  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/popisucenikausecase.png" />
+Najprije ćemo još jednom prikazati kako je učesnik(u ovom slučaju bilo koji tip korisnika osim učenika) u interakciji sa slučajem korištenja _Pregledavanje učenika_. Učesnik nakon aktivacije slučaja korištenja ima mogućnost dodavanja novog učenika ili brisanja postojećeg.<br/><br/>
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/popisucenikausecase.vpd.png" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/popisucenikausecase.vpd.png" />
 </a><br/><br/>
 
-Inicijalna verzija dizajna forme za _Popis učenika_ prikazana je sljedećom slikom.<br/><br/>
-<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/popisucenikadizajn.PNG" target="_blank">
-  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/popisucenikadizajn.PNG" />
+Dizajna forme za _Pregledavanje učenika_ prikazana je sljedećom slikom.<br/><br/>
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/popisUcenikaDizajnNovi.PNG" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/popisUcenikaDizajnNovi.PNG" />
 </a><br/><br/>
 
-Inicijalna verzija dizajna forme za _Dodaj novog učenika_ prikazana je sljedećom slikom.<br/><br/>
-<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/dodajnovogucenikadizajn.PNG" target="_blank">
-  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/dodajnovogucenikadizajn.PNG" />
+Sljedeći dijagram aktivnosti opisuje unutarnju logiku slučaja korištenja _Pregledavanje učenika_ zajedno sa brisanjem odabranog korisnika i odnos između korisnika, desktop aplikacije i baze podataka.<br/><br/>
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/popisucenikaibrisanjeaktivnost.vpd.png" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/popisucenikaibrisanjeaktivnost.vpd.png" />
 </a><br/><br/>
 
-Sljedeći dijagram aktivnosti opisuje unutarnju logiku slučaja korištenja _Popis učenika_ i odnos između korisnika, desktop aplikacije i baze podataka.<br/><br/>
-<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/popisucenikaaktivnost.png" target="_blank">
-  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/popisucenikaaktivnost.png" />
+Dizajna forme za _Dodavanje novog učenika_ prikazana je sljedećom slikom.<br/><br/>
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/dodavanjeNovogUcenikaDizajn.PNG" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/dodavanjeNovogUcenikaDizajn.PNG" />
 </a><br/><br/>
 
-Za još bolje shvaćanje unutarnje logike slučaja korištenja _Dodaj novog učenika_ dan je i dijagram slijeda za ovaj slučaj korištenja.<br/><br/>
+Za bolje shvaćanje unutarnje logike slučaja korištenja _Dodavanje novog učenika_ dan je i dijagram slijeda za ovaj slučaj korištenja.<br/><br/>
 <a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/dodajucenikaslijed.png" target="_blank">
   <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/dodajucenikaslijed.png" />
 </a><br/><br/>
