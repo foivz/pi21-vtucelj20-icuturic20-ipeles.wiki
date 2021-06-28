@@ -185,7 +185,7 @@ Dijagram klasa za ovaj slučaj korištenja prikazan je na sljedećoj slici.<br/>
 <a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/rjesavanjekvizaclass.vpd.png" target="_blank">
   <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/rjesavanjekvizaclass.vpd.png" />
 </a><br/><br/>
-## 2.9. Detaljna specifikacija pregledavanje učenika - dodavanje/brisanje učenika(Valentina Tucelj)
+## 2.9. Detaljna specifikacija pregledavanje učenika + dodavanje/brisanje učenika(Valentina Tucelj)
 U ovom dijelu bit će detaljno razrađen slučaj korištenja _Pregledavanje učenika_ koji je prikazan na dijagramima slučajeva korištenja za sve tipove korisnika osim za tip učenik.
 ### 2.9.1. Naziv
 UC2. _Pregledavanje učenika_
@@ -202,7 +202,7 @@ Najprije ćemo još jednom prikazati kako je učesnik(u ovom slučaju bilo koji 
   <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/popisucenikausecase.vpd.png" />
 </a><br/><br/>
 
-Dizajna forme za _Pregledavanje učenika_ prikazana je sljedećom slikom.<br/><br/>
+Dizajna forme za _Pregledavanje učenika_ prikazan je sljedećom slikom.<br/><br/>
 <a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/popisUcenikaDizajnNovi.PNG" target="_blank">
   <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/popisUcenikaDizajnNovi.PNG" />
 </a><br/><br/>
@@ -211,6 +211,25 @@ Sljedeći dijagram aktivnosti opisuje unutarnju logiku slučaja korištenja _Pre
 <a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/popisucenikaibrisanjeaktivnost.vpd.png" target="_blank">
   <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/popisucenikaibrisanjeaktivnost.vpd.png" />
 </a><br/><br/>
+
+Dijagram klasa za slučaj korištenja _Pregledavanje učenika_ prikazan je na sljedećoj slici.<br/><br/>
+<a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/pregledavanjeUcenikaclass.vpd.png" target="_blank">
+  <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/pregledavanjeUcenikaclass.vpd.png" />
+</a><br/><br/>
+
+### 2.9.4. Naziv
+UC2. _Dodavanje učenika_
+### 2.9.5. Opis
+Slučaj korištenja _Dodavanje učenika_ mogu aktivirati svi učesnici osim učesnika _Učenik_, ali predviđeno je da ga najviše koriste učesnici _Nastavnik_.  Slučaj korištenja _Dodavanje učenika_ jednako se ponaša nakon aktivacije kod svih tipova učesnika koji mogu aktivirati ovaj slučaj korištenja.
+### 2.9.6. Scenarij _Dodavanje učenika_
+1. Nastavnik pristupa formi za dodavanje učenika
+2. Nastavnik popunjava tražene podatke
+3. Za korisničko ime i lozinku može koristiti opcije generiranja lozinke ili korisničkog imena, klik na gumb Generiraj korisničko ime ili Generiraj lozinku
+4. Za dodavanje učenika kliknuti na gumb Dodaj
+
+Iznimke:<br/>
+* Ukoliko nastavnik želi koristiti generiranje korisničkog imena, a nije upisao ime i prezime učenika ispisuje se poruka o grešci.
+* Ukoliko korisničko ime već postoji u bazi javlja se poruka o zauzetom korisničkom imenu
 
 Dizajna forme za _Dodavanje novog učenika_ prikazana je sljedećom slikom.<br/><br/>
 <a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/dodavanjeNovogUcenikaDizajn.PNG" target="_blank">
