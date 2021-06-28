@@ -64,20 +64,23 @@ Uz funkcionalne zahtjeve koji opisuju kako aplikacija radi bitno je navesti i ne
 U našem slučaju sigurnost se odnosi na pristup. Osigurano je da unutar aplikacije korisnici imaju pristup samo elementima aplikacije koji su za njih namijenjeni. Unutar aplikacije postoje četiri vrste uloga: superadmin, admin, nastavnik i učenik. 
 
 **Dizajn**
-* svako sučelje dizajnirano je na način da korisnik ima što jednostavnije i intuitivno korištenje
-Korisničko sučelje za učenika razlikuje se od korisničkog sučelja za ostale uloge u aplikaciji. Svako sučelje sadrži izbornik s opcijama koje korisnika lagano vode kroz aplikaciju na način na koji je i zamišljeno.<br/>
+* svako sučelje dizajnirano je na način da korisnik ima što jednostavnije i intuitivno korištenje<br/>
+Korisničko sučelje za učenika razlikuje se od korisničkog sučelja za ostale uloge u aplikaciji. Svako sučelje sadrži izbornik s opcijama koje korisnika razumno vode kroz aplikaciju na način na koji je i zamišljeno. Boje i fontovi su prihvatljivog tipa.<br/>
 * postoji pomoć korisnicima kojoj je moguće pristupiti u svakom koraku<br/>
-
+U svakom koraku korisnicima je dostupna pomoć pritiskom na tipku F1 gdje može dobiti dodatne informacije o radu i korištenju aplikacije.
 
 **Skalabilnost**
 * sustav treba moći zadovoljavati sve zahtjeve i u slučaju povećanja broja korisnika<br/>
+Ukoliko dođe do toga da sustav namjerava koristiti veći broj ljudi, aplikacija i dalje mora svima omogućiti nesmetan rad.
 
 **Dostupnost**
-* aplikacija je korisnicima dostupna bez prekida
+* aplikacija je korisnicima dostupna bez prekida<br/>
+Aplikacija je dostupna uvijek, što znači da se može koristiti 24/7 svaki dan u godini. Ukoliko dođe do greške, isporučitelj se istu obvezuje ispraviti u najkraćem mogućem roku.
 * aplikacija je razvijena za Windows operacijske sustave<br/>
 
 **Performanse**
-* kratko vrijeme reagiranja na korisničku radnju
+* kratko vrijeme reagiranja na korisničku radnju<br/>
+Aplikacija mora izvršavati određene korisničke zahtjeve očekivanom brzinom i bez velikog kašnjenja koje bi kočilo korisnika u radu i korištenju aplikacije. Poruke poslane mailom ne smiju imati preveliko kašnjenje.
 * kod testiranja potrebno mjeriti vrijeme reagiranja<br/>
 
 # 2. Specifikacija dizajna proizvoda
