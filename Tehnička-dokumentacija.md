@@ -26,7 +26,7 @@ Da bi učenik mogao krenuti s rješavanjem kviza potrebno je pomoću funkcionaln
 <a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/odabirIKvizDizajn.PNG" target="_blank">
   <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/odabirIKvizDizajn.PNG" />
 </a><br/><br/>
-Kviz se rješava na način da je na svako pitanje potrebno ponuditi jedan odgovor kao točan i nakon toga kliknuti na gumb Sljedeće pitanje. Kada se riješi cijeli kviz, tj. kad se dođe do zadnjeg pitanja i klikne se Sljedeće pitanje otvara se nova forma s prikazom svih pitanja, danih odgovora i konačnim rezultatom. Nakon pregleda potrebno je kliknuti na gumb Završi kojim se forme(Rješavanje kviza, pregled rezultat) zatvaraju i automatski se učeniku i zaduženom nastavniku šalje mail s prethodnim prikaz rezultat u obliku pdf-a. Sljedeća slika prikazuje rješavanje kviza, klik na Sljedeće pitanje kada se dođe do zadnjeg pitanja i otvaranje forme za pregled rezultata.<br/><br/>
+Kviz se rješava na način da je na svako pitanje potrebno ponuditi jedan odgovor kao točan i nakon toga kliknuti na gumb Sljedeće pitanje. Kada se riješi cijeli kviz, tj. kad se dođe do zadnjeg pitanja i klikne se Sljedeće pitanje otvara se nova forma s prikazom svih pitanja, danih odgovora i konačnim rezultatom. Nakon pregleda potrebno je kliknuti na gumb Završi kojim se forme(Rješavanje kviza, pregled rezultata) zatvaraju i automatski se učeniku i zaduženom nastavniku šalje mail s prethodnim prikazanim rezultatom u obliku pdf-a. Sljedeća slika prikazuje rješavanje kviza, klik na Sljedeće pitanje kada se dođe do zadnjeg pitanja i otvaranje forme za pregled rezultata.<br/><br/>
 <a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/zadnjePitanjeIPdfDizajn.PNG" target="_blank">
   <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/zadnjePitanjeIPdfDizajn.PNG" />
 </a><br/><br/>
@@ -202,7 +202,7 @@ Najprije ćemo još jednom prikazati kako je učesnik(u ovom slučaju bilo koji 
   <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/popisucenikausecase.vpd.png" />
 </a><br/><br/>
 
-Dizajna forme za _Pregledavanje učenika_ prikazan je sljedećom slikom.<br/><br/>
+Dizajn forme za _Pregledavanje učenika_ prikazan je sljedećom slikom.<br/><br/>
 <a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/popisUcenikaDizajnNovi.PNG" target="_blank">
   <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/popisUcenikaDizajnNovi.PNG" />
 </a><br/><br/>
@@ -231,7 +231,7 @@ Iznimke:<br/>
 * Ukoliko nastavnik želi koristiti generiranje korisničkog imena, a nije upisao ime i prezime učenika ispisuje se poruka o grešci.
 * Ukoliko korisničko ime već postoji u bazi javlja se poruka o zauzetom korisničkom imenu
 
-Dizajna forme za _Dodavanje novog učenika_ prikazana je sljedećom slikom.<br/><br/>
+Dizajn forme za _Dodavanje novog učenika_ prikazana je sljedećom slikom.<br/><br/>
 <a href="https://raw.githubusercontent.com/foivz/pi21-vtucelj20-icuturic20-ipeles/master/Documentation/dodavanjeNovogUcenikaDizajn.PNG" target="_blank">
   <img src="https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/master/Documentation/dodavanjeNovogUcenikaDizajn.PNG" />
 </a><br/><br/>
