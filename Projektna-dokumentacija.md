@@ -40,4 +40,4 @@ Na slici ispod prikazana je cijena za izvršavanje pojedinih aktivnosti, kao i u
 ## Ponuda naručitelju  
 Na priloženom linku prikazana je ponuda naručitelju.  
 
-[Ponuda naručitelju](https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/0df472975b656ffe34c4f8a481c3080caff7e7cf/Documentation/Ponuda%20naru%C4%8Ditelju.pdf)
+[Ponuda naručitelju](https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/2b250f6689d188c28ff602d620c032b7036e76ef/Documentation/Kvisko%20ponuda.pdf)
