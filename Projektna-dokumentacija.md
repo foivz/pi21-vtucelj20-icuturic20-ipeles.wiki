@@ -37,6 +37,8 @@ Na slici ispod prikazana je cijena za izvršavanje pojedinih aktivnosti, kao i u
 
 ![Proračun projekta](https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/a07df597a8b35d540823ea05fbe7457ae0d147ea/Documentation/Tro%C5%A1ak%20projekta.png)  
 
+U sljedećoj tablici su prikazani svi varijabilni i fiksni troškovi koji su uključeni u ukupnu cijenu projekta. Uračunate su režije, najam poslovnog prostora kao i amortizacija za razdoblje izrade projekta. Cijena može varirati ukoliko dođe do promjene korisničkih zahtjeva.
+
 ![Tablica fiksnih i varijabilnih troškova](https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/86d010f2d86c91f5cb66758073ef7b7c0847f6cd/Documentation/Tro%C5%A1kovi%20projekta.png)  
 
 ## Ponuda naručitelju  
