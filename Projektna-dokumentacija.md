@@ -35,7 +35,9 @@ Od opreme koju koristimo za izradu projekta su stolno računalo, 2 prijenosna ra
 Također pomoću alata Microsoft Project izradili smo i troškovnik projekta. Članovi tima prosječno rade na projektu 4h za jednostavnije, 6h dnevno za zahtjevnije zadatke, a 8 sati dnevno tijekom pisanja koda. Cijena po satu je 65,00 kn, a podrazumijeva se da tim sve zadatke obavlja zajedno. Tim će ukupno u projekt uložiti oko 446 radnih sati, čija cijena na kraju iznosi 57 980,00 kn.  
 Na slici ispod prikazana je cijena za izvršavanje pojedinih aktivnosti, kao i utrošeno vrijeme u satima.
 
-![Proračun projekta](https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/a07df597a8b35d540823ea05fbe7457ae0d147ea/Documentation/Tro%C5%A1ak%20projekta.png)
+![Proračun projekta](https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/a07df597a8b35d540823ea05fbe7457ae0d147ea/Documentation/Tro%C5%A1ak%20projekta.png)  
+
+![Tablica fiksnih i varijabilnih troškova](https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/86d010f2d86c91f5cb66758073ef7b7c0847f6cd/Documentation/Tro%C5%A1kovi%20projekta.png)  
 
 ## Ponuda naručitelju  
 Na priloženom linku prikazana je ponuda naručitelju.  
