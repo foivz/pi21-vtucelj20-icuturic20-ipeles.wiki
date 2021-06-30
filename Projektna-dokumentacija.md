@@ -38,5 +38,6 @@ Na slici ispod prikazana je cijena za izvršavanje pojedinih aktivnosti, kao i u
 ![Proračun projekta](https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/a07df597a8b35d540823ea05fbe7457ae0d147ea/Documentation/Tro%C5%A1ak%20projekta.png)
 
 ## Ponuda naručitelju  
-Na priloženom linku prikazana je ponuda naručitelju.
+Na priloženom linku prikazana je ponuda naručitelju.  
+
 [Ponuda naručitelju](https://github.com/foivz/pi21-vtucelj20-icuturic20-ipeles/blob/f43c30ffba8d582ba1f099b9a473cb82b52fde3a/Documentation/Kvisko%20ponuda.pdf)
